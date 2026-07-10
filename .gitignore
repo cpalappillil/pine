@@ -1,0 +1,11 @@
+node_modules
+.env
+.env.local
+.env.*.local
+data/*
+!data/.gitkeep
+docs/screenshots/*.png
+!docs/screenshots/.gitkeep
+!docs/screenshots/pine-workspace.png
+.DS_Store
+Pine-AI-Latex-Editor-codebase/.orchids/

@@ -1,0 +1,27 @@
+{
+  "name": "pine",
+  "version": "0.2.0",
+  "description": "Pine: open-source AI agentic LaTeX editor",
+  "type": "module",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "doctor": "node scripts/doctor.mjs",
+    "dev": "node scripts/launch.mjs dev",
+    "build": "npm --prefix Pine-AI-Latex-Editor-codebase run build",
+    "start": "node scripts/launch.mjs start",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^4.22.2",
+    "multer": "^2.2.0",
+    "nanoid": "^5.1.6"
+  },
+  "overrides": {
+    "path-to-regexp": "0.1.13"
+  }
+}
